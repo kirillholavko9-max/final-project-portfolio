@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IADT Chess — Players/Registration</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Icons for footer -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+  <!-- ✅ Supabase (must be loaded before app.js uses it) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- ✅ Your Supabase config -->
+  <script>
+    window.SUPABASE_URL = "https://qegkgqhoejbztvofcbvi.supabase.co";
+    window.SUPABASE_KEY = "sb_publishable_9OR889D1QPZYZMYewMq0qg_hwVQ9yQK";
+  </script>
+
+  <!-- ✅ Your site JS -->
+  <script defer src="app.js"></script>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="nav-backdrop" id="navBackdrop"></div>
+
+    <div class="topbar-inner">
+      <div class="left">
+        <span class="logo"><img src="assets/logo.png" alt="IADT logo"></span>
+      </div>
+
+      <a class="brand" href="index.html">IADT CHESS</a>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" type="button">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="standings.html">Standings</a>
+        <a href="rules.html">Rules</a>
+        <a href="players.html">Players/Registration</a>
+        <a href="contact.html">Contact</a>
+        <a href="news.html">News</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- TITLE STRIP -->
+  <div class="title-strip title-strip--pro reveal">
+    <div class="ts-inner">
+      <div class="ts-left">
+        <div class="ts-kicker">TOURNAMENT</div>
+
+        <div class="ts-title-card">
+          <h2 class="ts-title">
+            IADT CHESS 2026<br>
+            <span>RAPID</span>
+          </h2>
+        </div>
+
+        <div class="ts-meta">
+          <span class="pill pill-primary">Rapid 10+5</span>
+          <span class="pill pill-primary">One Open</span>
+          <span class="pill pill-soft">Not FIDE rated</span>
+        </div>
+      </div>
+
+      <div class="ts-right">
+        <img class="ts-logo" src="assets/clearlogo.png" alt="IADT logo">
+      </div>
+    </div>
+  </div>
+
+  <main class="page">
+    <div class="block reveal">
+      <div class="info-grid">
+        <div class="label">Date</div>        <div class="value">18/03/2026 4pm</div>
+        <div class="label">End date</div>    <div class="value">18/03/2026 6pm</div>
+        <div class="label">Location</div>    <div class="value">Kill Ave, Dún Laoghaire, Dublin, A96 KH79</div>
+        <div class="label">Sections</div>    <div class="value">One Open</div>
+        <div class="label">Contact</div>     <div class="value"><a href="contact.html">Kyrylo Kholiavko</a></div>
+        <div class="label">Flyer</div>       <div class="value">—</div>
+        <div class="label">Category</div>    <div class="value">Irish</div>
+        <div class="label">FIDE Rated?</div> <div class="value">No</div>
+        <div class="label">Time Control</div><div class="value">Rapid 10+5</div>
+      </div>
+
+      <h3 class="h-center" style="margin-top:46px;">Notes</h3>
+      <div class="notes">
+        5 rounds at 10+5 One Open Section – Not FIDE rated.<br>
+        Prizes: 1st - 40€, 2nd - 30€, 3rd - 20€. 1st - 15€ for beginners<br>
+        Tournament contact &amp; arbiter: Kyrylo Kholiavko<br><br>
+        Full details on website.
+      </div>
+
+      <h3 class="h-center" id="enter">Enter Tournament</h3>
+      <div class="cta">
+        <button id="payBtn" class="btn" type="button">€10</button>
+        <div class="muted" style="margin-top:10px;">Click €10 to open the registration form.</div>
+      </div>
+
+      <h3 class="h-center">Entries</h3>
+      <div class="subrow">
+        <div style="font-size:34px;font-weight:700;">Open</div>
+        <div class="muted"><span id="count">0</span>/<span id="cap">20</span> entries</div>
+      </div>
+
+      <div id="entries" class="entries-grid"></div>
+    </div>
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal" id="regModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="regTitle">
+      <div class="modal-head">
+        <h3 class="modal-title" id="regTitle">Registration — €10</h3>
+        <button class="modal-close" id="regClose" type="button" aria-label="Close">×</button>
+      </div>
+
+      <div class="modal-body">
+        <form id="regForm" class="form">
+          <div class="field">
+            <label>Nickname</label>
+            <input id="nick" type="text" placeholder="Mykhailo Karmanov" autocomplete="off">
+          </div>
+
+          <div class="field">
+            <label>Contact</label>
+            <input id="contact" type="text" placeholder="@telegram / discord / email" autocomplete="off">
+          </div>
+
+          <div class="field">
+            <label>Rating (optional)</label>
+            <input id="rating" type="number" placeholder="1500">
+          </div>
+
+          <div class="field">
+            <label>Section</label>
+            <select id="section">
+              <option>Open</option>
+            </select>
+          </div>
+
+          <button class="btn" type="submit">Add entry</button>
+          <p id="msg" class="msg"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <img class="footer-logo" src="assets/clearlogo.png" alt="IADT Chess">
+          <div>
+            <div class="footer-title">IADT CHESS</div>
+            <div class="footer-sub">Tournament hub • Dublin</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-heading">Links</div>
+        <div class="footer-links">
+          <a href="schedule.html">Schedule</a>
+          <a href="standings.html">Standings</a>
+          <a href="rules.html">Rules</a>
+          <a href="players.html">Players / Registration</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-heading">Contact / Social</div>
+
+        <a class="footer-mail" href="mailto:kirillholavko9@gmail.com">
+          <i class="fa-regular fa-envelope"></i>
+          <span>kirillholavko9@gmail.com</span>
+        </a>
+
+        <div class="footer-social">
+          <a class="social-btn" href="https://www.instagram.com/iadt.chess/" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <a class="social-btn" href="https://lichess.org/team/iadt_chess" target="_blank" rel="noopener" aria-label="Lichess">
+            <span class="lichess-badge">L</span>
+          </a>
+
+          <a class="social-btn" href="https://www.chess.com/club/iadt-chess/join/29820a" target="_blank" rel="noopener" aria-label="Chess.com">
+            <i class="fa-solid fa-chess-knight"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 IADT Chess</span>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+</body>
+</html>

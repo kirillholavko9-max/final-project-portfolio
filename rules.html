@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IADT Chess — Rules</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+
+  <!-- Иконки для футера -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="nav-backdrop" id="navBackdrop"></div>
+
+    <div class="topbar-inner">
+      <div class="left">
+        <span class="logo"><img src="assets/logo.png" alt="IADT logo"></span>
+      </div>
+
+      <a class="brand" href="index.html">IADT CHESS</a>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" type="button">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="standings.html">Standings</a>
+        <a href="rules.html">Rules</a>
+        <a href="players.html">Players/Registration</a>
+        <a href="contact.html">Contact</a>
+        <a href="news.html">News</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO (без текста) -->
+  <section class="hero no-text"></section>
+
+  <main class="page">
+    <div class="rules-wrap">
+
+      <!-- INTRO CARD -->
+      <div class="rules-card rules-intro reveal" data-delay="0.10">
+        <div class="rules-intro-left">
+          <div class="rules-kicker">OFFICIAL RULES</div>
+          <h2 class="rules-title">FIDE Laws of Chess</h2>
+
+          <p class="rules-text">
+            This tournament is conducted in accordance with the official <b>FIDE Laws of Chess</b>.
+            All players are expected to follow these rules to ensure fair play and sportsmanship.
+          </p>
+
+          <div class="rules-actions">
+            <a class="btn rules-btn" href="https://www.fide.com" target="_blank" rel="noopener">
+              Open fide.com
+            </a>
+
+            <a class="rules-link" href="contact.html">
+              Questions? Contact the arbiter →
+            </a>
+          </div>
+        </div>
+
+        <div class="rules-intro-right">
+          <!-- ВАЖНО: положи картинку в assets/fide.png -->
+          <img class="rules-fide" src="assets/fide.png" alt="FIDE logo">
+        </div>
+      </div>
+
+      <!-- GRID CARDS -->
+      <div class="rules-grid">
+        <div class="rules-card reveal" data-delay="0.16">
+          <h3 class="rules-h3">Key points (quick)</h3>
+          <ul class="rules-list">
+            <li>Touch-move applies (if you touch a piece, you must move it if legal).</li>
+            <li>Illegal move: stop the clock and call the arbiter.</li>
+            <li>Respect the opponent and keep the playing area quiet.</li>
+            <li>Phone sounds can mean penalties (follow arbiter instructions).</li>
+          </ul>
+        </div>
+
+        <div class="rules-card reveal" data-delay="0.20">
+          <h3 class="rules-h3">Tournament conduct</h3>
+          <ul class="rules-list">
+            <li>Arrive on time — rounds start as scheduled.</li>
+            <li>Fair play is mandatory. Suspicious behavior may be investigated.</li>
+            <li>Any disputes → arbiter decision is final for the event.</li>
+            <li>Be friendly: this is a community tournament 💙</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- EXTRA CARD -->
+      <div class="rules-card reveal" data-delay="0.24" style="margin-top:18px;">
+        <h3 class="rules-h3">Need the full document?</h3>
+        <p class="rules-text" style="margin: 10px 0 0;">
+          Use the official FIDE website for the latest and complete rules.
+          <a href="https://www.fide.com" target="_blank" rel="noopener">fide.com</a>
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <img class="footer-logo" src="assets/clearlogo.png" alt="IADT Chess">
+          <div>
+            <div class="footer-title">IADT CHESS</div>
+            <div class="footer-sub">Tournament hub • Dublin</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-heading">Links</div>
+        <div class="footer-links">
+          <a href="schedule.html">Schedule</a>
+          <a href="standings.html">Standings</a>
+          <a href="rules.html">Rules</a>
+          <a href="players.html">Players / Registration</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-heading">Contact / Social</div>
+
+        <a class="footer-mail" href="mailto:kirillholavko9@gmail.com">
+          <i class="fa-regular fa-envelope"></i>
+          <span>kirillholavko9@gmail.com</span>
+        </a>
+
+        <div class="footer-social">
+          <a class="social-btn" href="https://www.instagram.com/iadt.chess/" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <a class="social-btn" href="https://lichess.org/team/iadt_chess" target="_blank" rel="noopener" aria-label="Lichess">
+            <span class="lichess-badge">L</span>
+          </a>
+
+          <a class="social-btn" href="https://www.chess.com/club/iadt-chess/join/29820a" target="_blank" rel="noopener" aria-label="Chess.com">
+            <i class="fa-solid fa-chess-knight"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 IADT Chess</span>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+</body>
+</html>

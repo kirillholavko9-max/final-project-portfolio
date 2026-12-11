@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IADT Chess — Schedule</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+
+  <!-- Иконки для футера -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="nav-backdrop" id="navBackdrop"></div>
+
+    <div class="topbar-inner">
+      <div class="left">
+        <span class="logo"><img src="assets/logo.png" alt="IADT logo"></span>
+      </div>
+
+      <a class="brand" href="index.html">IADT CHESS</a>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" type="button">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="standings.html">Standings</a>
+        <a href="rules.html">Rules</a>
+        <a href="players.html">Players/Registration</a>
+        <a href="contact.html">Contact</a>
+        <a href="news.html">News</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero no-text"></section>
+
+  <main class="page">
+    <div class="schedule-wrap">
+
+      <!-- Intro card -->
+      <div class="schedule-card reveal" data-delay="0.10">
+        <div class="schedule-head">
+          <div>
+            <div class="schedule-kicker">TOURNAMENT DAY</div>
+            <h2 class="schedule-title">Round Schedule</h2>
+
+            <div class="schedule-pills">
+              <span class="pill pill-primary">18 March 2026</span>
+              <span class="pill pill-primary">Start 16:00</span>
+              <span class="pill pill-soft">Rounds every 25 min</span>
+            </div>
+          </div>
+
+          <img class="schedule-logo" src="assets/clearlogo.png" alt="IADT logo">
+        </div>
+
+        <p class="schedule-text">
+          Please arrive a little early so we can start the first round on time.
+        </p>
+      </div>
+
+      <!-- Table card -->
+      <div class="schedule-card reveal" data-delay="0.16" style="margin-top:18px;">
+        <h3 class="schedule-h3">Rounds</h3>
+
+        <div class="schedule-table-wrap">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th>Round</th>
+                <th>Start</th>
+                <th>End (approx.)</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="round-badge">1</span></td>
+                <td>16:00</td>
+                <td>16:25</td>
+                <td>Start of the tournament</td>
+              </tr>
+              <tr>
+                <td><span class="round-badge">2</span></td>
+                <td>16:25</td>
+                <td>16:50</td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span class="round-badge">3</span></td>
+                <td>16:50</td>
+                <td>17:15</td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span class="round-badge">4</span></td>
+                <td>17:15</td>
+                <td>17:40</td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span class="round-badge">5</span></td>
+                <td>17:40</td>
+                <td>18:05</td>
+                <td>Last round</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="schedule-note">
+          Times are approximate and may shift slightly depending on round finishing time.
+        </div>
+      </div>
+
+      <!-- Extra info card -->
+      <div class="schedule-card reveal" data-delay="0.22" style="margin-top:18px;">
+        <h3 class="schedule-h3">Location</h3>
+        <p class="schedule-text" style="margin-top:10px;">
+          Kill Ave, Dún Laoghaire, Dublin, A96 KH79
+          <br>
+          <a class="schedule-link" href="players.html">Go to Players/Registration →</a>
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER (как на остальных страницах) -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <img class="footer-logo" src="assets/clearlogo.png" alt="IADT Chess">
+          <div>
+            <div class="footer-title">IADT CHESS</div>
+            <div class="footer-sub">Tournament hub • Dublin</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-heading">Links</div>
+        <div class="footer-links">
+          <a href="schedule.html">Schedule</a>
+          <a href="standings.html">Standings</a>
+          <a href="rules.html">Rules</a>
+          <a href="players.html">Players / Registration</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-heading">Contact / Social</div>
+
+        <a class="footer-mail" href="mailto:kirillholavko9@gmail.com">
+          <i class="fa-regular fa-envelope"></i>
+          <span>kirillholavko9@gmail.com</span>
+        </a>
+
+        <div class="footer-social">
+          <a class="social-btn" href="https://www.instagram.com/iadt.chess/" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <a class="social-btn" href="https://lichess.org/team/iadt_chess" target="_blank" rel="noopener" aria-label="Lichess">
+            <span class="lichess-badge">L</span>
+          </a>
+
+          <a class="social-btn" href="https://www.chess.com/club/iadt-chess/join/29820a" target="_blank" rel="noopener" aria-label="Chess.com">
+            <i class="fa-solid fa-chess-knight"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 IADT Chess</span>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+</body>
+</html>

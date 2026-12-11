@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IADT Chess — Admin</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+  <!-- Netlify Identity widget -->
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">IADT CHESS</a>
+      <nav class="nav" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="standings.html">Standings</a>
+        <a href="rules.html">Rules</a>
+        <a href="players.html">Players/Registration</a>
+        <a href="contact.html">Contact</a>
+        <a class="active" href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero no-text"></section>
+
+  <main class="page">
+    <div class="block reveal">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+        <div>
+          <h3 style="margin:0;">Admin — Contact messages</h3>
+          <div class="muted" style="margin-top:6px;">Only users with role <b>admin</b> can see submissions.</div>
+        </div>
+
+        <div style="display:flex;gap:10px;align-items:center;">
+          <button class="btn btn-soft" id="adminLoginBtn" type="button">Login</button>
+          <button class="btn btn-soft" id="adminLogoutBtn" type="button" style="display:none;">Logout</button>
+          <button class="btn" id="adminRefreshBtn" type="button" style="display:none;">Refresh</button>
+        </div>
+      </div>
+
+      <div class="admin-divider" style="margin:18px 0;"></div>
+
+      <div id="adminState" class="muted">Loading…</div>
+
+      <div id="adminTableWrap" style="display:none; margin-top:14px; overflow:auto;">
+        <table class="admin-table" style="width:100%; border-collapse:collapse;">
+          <thead>
+            <tr>
+              <th style="text-align:left; padding:12px; border-bottom:1px solid rgba(0,0,0,.08);">Date</th>
+              <th style="text-align:left; padding:12px; border-bottom:1px solid rgba(0,0,0,.08);">Name</th>
+              <th style="text-align:left; padding:12px; border-bottom:1px solid rgba(0,0,0,.08);">Email</th>
+              <th style="text-align:left; padding:12px; border-bottom:1px solid rgba(0,0,0,.08);">Discord/Telegram</th>
+              <th style="text-align:left; padding:12px; border-bottom:1px solid rgba(0,0,0,.08);">Message</th>
+            </tr>
+          </thead>
+          <tbody id="adminTbody"></tbody>
+        </table>
+      </div>
+
+    </div>
+  </main>
+</body>
+</html>

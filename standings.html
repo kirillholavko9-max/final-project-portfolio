@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IADT Chess — Standings</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="nav-backdrop" id="navBackdrop"></div>
+
+    <div class="topbar-inner">
+      <div class="left">
+        <span class="logo"><img src="assets/logo.png" alt="IADT logo"></span>
+      </div>
+
+      <a class="brand" href="index.html">IADT CHESS</a>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" type="button">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="standings.html">Standings</a>
+        <a href="rules.html">Rules</a>
+        <a href="players.html">Players/Registration</a>
+        <a href="contact.html">Contact</a>
+        <a href="news.html">News</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero no-text"></section>
+
+  <main class="page">
+    <div class="block reveal">
+      <div class="standings-top">
+        <div>
+          <h3 class="standings-title">Standings & Round Tables</h3>
+          <p class="standings-sub muted">
+            Round files will be uploaded on tournament day. Buttons are disabled until PDFs are ready.
+          </p>
+        </div>
+
+        <div class="standings-pill">
+          <span class="dot"></span>
+          <span>2026 Rapid • Open</span>
+        </div>
+      </div>
+
+      <!-- Accordion -->
+      <div class="rounds-acc">
+        <!-- Round 1 -->
+        <details class="round-item">
+          <summary class="round-head">
+            <div class="round-left">
+              <div class="round-badge">R1</div>
+              <div class="round-text">
+                <div class="round-title">Round 1</div>
+                <div class="round-sub">Results & Standings</div>
+              </div>
+            </div>
+            <div class="round-right">
+              <span class="round-hint">tap</span>
+              <span class="round-chevron" aria-hidden="true"></span>
+            </div>
+          </summary>
+
+          <div class="round-body">
+            <div class="round-grid">
+              <div class="round-card">
+                <div class="round-card-top">
+                  <div class="round-card-title">Results</div>
+                  <div class="round-card-tag">PDF</div>
+                </div>
+                <div class="round-card-text">Not uploaded yet.</div>
+                <div class="round-card-actions">
+                  <a class="round-btn disabled" aria-disabled="true" href="assets/r1-results.pdf" onclick="return false;">Results</a>
+                  <span class="muted">upload later: <code>assets/r1-results.pdf</code></span>
+                </div>
+              </div>
+
+              <div class="round-card">
+                <div class="round-card-top">
+                  <div class="round-card-title">Standings</div>
+                  <div class="round-card-tag">PDF</div>
+                </div>
+                <div class="round-card-text">Not uploaded yet.</div>
+                <div class="round-card-actions">
+                  <a class="round-btn disabled" aria-disabled="true" href="assets/r1-standings.pdf" onclick="return false;">Standings</a>
+                  <span class="muted">upload later: <code>assets/r1-standings.pdf</code></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- Round 2 -->
+        <details class="round-item">
+          <summary class="round-head">
+            <div class="round-left">
+              <div class="round-badge">R2</div>
+              <div class="round-text">
+                <div class="round-title">Round 2</div>
+                <div class="round-sub">Results & Standings</div>
+              </div>
+            </div>
+            <div class="round-right">
+              <span class="round-hint">tap</span>
+              <span class="round-chevron" aria-hidden="true"></span>
+            </div>
+          </summary>
+
+          <div class="round-body">
+            <div class="round-grid">
+              <div class="round-card">
+                <div class="round-card-top">
+                  <div class="round-card-title">Results</div>
+                  <div class="round-card-tag">PDF</div>
+                </div>
+                <div class="round-card-text">Not uploaded yet.</div>
+                <div class="round-card-actions">
+                  <a class="round-btn disabled" aria-disabled="true" href="assets/r2-results.pdf" onclick="return false;">Results</a>
+                  <span class="muted">upload later: <code>assets/r2-results.pdf</code></span>
+                </div>
+              </div>
+
+              <div class="round-card">
+                <div class="round-card-top">
+                  <div class="round-card-title">Standings</div>
+                  <div class="round-card-tag">PDF</div>
+                </div>
+                <div class="round-card-text">Not uploaded yet.</div>
+                <div class="round-card-actions">
+                  <a class="round-btn disabled" aria-disabled="true" href="assets/r2-standings.pdf" onclick="return false;">Standings</a>
+                  <span class="muted">upload later: <code>assets/r2-standings.pdf</code></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- Round 3 -->
+        <details class="round-item">
+          <summary class="round-head">
+            <div class="round-left">
+              <div class="round-badge">R3</div>
+              <div class="round-text">
+                <div class="round-title">Round 3</div>
+                <div class="round-sub">Results & Standings</div>
+              </div>
+            </div>
+            <div class="round-right">
+              <span class="round-hint">tap</span>
+              <span class="round-chevron" aria-hidden="true"></span>
+            </div>
+          </summary>
+
+          <div class="round-body">
+            <div class="round-grid">
+              <div class="round-card">
+                <div class="round-card-top">
+                  <div class="round-card-title">Results</div>
+                  <div class="round-card-tag">PDF</div>
+                </div>
+                <div class="round-card-text">Not uploaded yet.</div>
+                <div class="round-card-actions">
+                  <a class="round-btn disabled" aria-disabled="true" href="assets/r3-results.pdf" onclick="return false;">Results</a>
+                  <span class="muted">upload later: <code>assets/r3-results.pdf</code></span>
+                </div>
+              </div>
+
+              <div class="round-card">
+                <div class="round-card-top">
+                  <div class="round-card-title">Standings</div>
+                  <div class="round-card-tag">PDF</div>
+                </div>
+                <div class="round-card-text">Not uploaded yet.</div>
+                <div class="round-card-actions">
+                  <a class="round-btn disabled" aria-disabled="true" href="assets/r3-standings.pdf" onclick="return false;">Standings</a>
+                  <span class="muted">upload later: <code>assets/r3-standings.pdf</code></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- Round 4 -->
+        <details class="round-item">
+          <summary class="round-head">
+            <div class="round-left">
+              <div class="round-badge">R4</div>
+              <div class="round-text">
+                <div class="round-title">Round 4</div>
+                <div class="round-sub">Results & Standings</div>
+              </div>
+            </div>
+            <div class="round-right">
+              <span class="round-hint">tap</span>
+              <span class="round-chevron" aria-hidden="true"></span>
+            </div>
+          </summary>
+
+          <div class="round-body">
+            <div class="round-grid">
+              <div class="round-card">
+                <div class="round-card-top">
+                  <div class="round-card-title">Results</div>
+                  <div class="round-card-tag">PDF</div>
+                </div>
+                <div class="round-card-text">Not uploaded yet.</div>
+                <div class="round-card-actions">
+                  <a class="round-btn disabled" aria-disabled="true" href="assets/r4-results.pdf" onclick="return false;">Results</a>
+                  <span class="muted">upload later: <code>assets/r4-results.pdf</code></span>
+                </div>
+              </div>
+
+              <div class="round-card">
+                <div class="round-card-top">
+                  <div class="round-card-title">Standings</div>
+                  <div class="round-card-tag">PDF</div>
+                </div>
+                <div class="round-card-text">Not uploaded yet.</div>
+                <div class="round-card-actions">
+                  <a class="round-btn disabled" aria-disabled="true" href="assets/r4-standings.pdf" onclick="return false;">Standings</a>
+                  <span class="muted">upload later: <code>assets/r4-standings.pdf</code></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- Round 5 -->
+        <details class="round-item">
+          <summary class="round-head">
+            <div class="round-left">
+              <div class="round-badge">R5</div>
+              <div class="round-text">
+                <div class="round-title">Round 5</div>
+                <div class="round-sub">Results & Standings</div>
+              </div>
+            </div>
+            <div class="round-right">
+              <span class="round-hint">tap</span>
+              <span class="round-chevron" aria-hidden="true"></span>
+            </div>
+          </summary>
+
+          <div class="round-body">
+            <div class="round-grid">
+              <div class="round-card">
+                <div class="round-card-top">
+                  <div class="round-card-title">Results</div>
+                  <div class="round-card-tag">PDF</div>
+                </div>
+                <div class="round-card-text">Not uploaded yet.</div>
+                <div class="round-card-actions">
+                  <a class="round-btn disabled" aria-disabled="true" href="assets/r5-results.pdf" onclick="return false;">Results</a>
+                  <span class="muted">upload later: <code>assets/r5-results.pdf</code></span>
+                </div>
+              </div>
+
+              <div class="round-card">
+                <div class="round-card-top">
+                  <div class="round-card-title">Standings</div>
+                  <div class="round-card-tag">PDF</div>
+                </div>
+                <div class="round-card-text">Not uploaded yet.</div>
+                <div class="round-card-actions">
+                  <a class="round-btn disabled" aria-disabled="true" href="assets/r5-standings.pdf" onclick="return false;">Standings</a>
+                  <span class="muted">upload later: <code>assets/r5-standings.pdf</code></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <img class="footer-logo" src="assets/clearlogo.png" alt="IADT Chess">
+          <div>
+            <div class="footer-title">IADT CHESS</div>
+            <div class="footer-sub muted">Tournament hub • Dublin</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-heading">Links</div>
+        <div class="footer-links">
+          <a href="schedule.html">Schedule</a>
+          <a href="standings.html">Standings</a>
+          <a href="rules.html">Rules</a>
+          <a href="players.html">Players / Registration</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-heading">Social</div>
+        <div class="footer-links">
+          <a href="https://www.instagram.com/iadt.chess/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://lichess.org/team/iadt_chess" target="_blank" rel="noopener">Lichess</a>
+          <a href="https://www.chess.com/club/iadt-chess/join/29820a" target="_blank" rel="noopener">Chess.com</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 IADT Chess</span>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+</body>
+</html>
